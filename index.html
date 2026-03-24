@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amortization Calculator</title>
+    <script src="amortizationCalculator.js" defer> </script>
+
+</head>
+<body class="container">
+    <h1>Amortization Calculator</h1>
+    <p>Name: Elnatan Teaghes</p>
+    <p>Email: eeteaghes@my.waketech.edu</p>
+    <p>Date: 03/24/2026</p>
+
+    <div class="input-section">
+            <div class="input-group">
+                <div>
+                    <label for="principal">Principal Amount($):</label>
+                    <input type="number" id="principal">
+                </div>
+                <div>
+                    <label for="interestRate">Interest Rate(%):</label>
+                    <input type="number" id="interestRate">
+                </div>
+                <div>
+                    <label for="termYears">Mortgage Term(Years):</label>
+                    <input type="number" id="termYears">
+                </div>
+            </div>
+            <div class="button-group">
+                <button id="calculateMortgage">Calculate Mortgage</button>
+
+        <div id="resultsContainer" class="hidden">
+            <div id="mortgageResults"></div>
+            <h3>Amortization Summary</h3>
+            <table id="scheduleTable">
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Payment</th>
+                        <th>Interest</th>
+                        <th>Principal</th>
+                        <th>Rem_Balance</th>
+                    </tr>
+                </thead>
+                <tbody id="scheduleBody">
+                </tbody>
+            </table>
+        </div>
+
+        <div id="completeMessage"></div>
+        <div id="errorMessage"></div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
